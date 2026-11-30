@@ -2,7 +2,7 @@
   <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=dhanuxuu"><img src="https://www.gitskins.com/api/section/hero?username=dhanuxuu&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F154684333%3Fu%3D43ffa86ca34be63c59fa1a6aaf762bf69bd54af0%26v%3D4" alt="dhanuxuu hero visual" /></a>
 </p>
 
-<p align="center"><b>D. Hansani Dhanushika Katugampala </b> · Frontend or full-stack engineer<br/><sub>I'm an undergraduate at the University of Sri Jayewardenepura, currently pursuing a Bachelor of Computing (Honours) in Computer Science.</sub></p>
+<p align="center"><b>D. Hansani Dhanushika </b> · SOC Analyst<br/><sub>I'm an undergraduate at the University of Sri Jayewardenepura, currently pursuing a Bachelor of Computing (Honours) in Computer Science.</sub></p>
 
 <p align="center"><a href="https://github.com/dhanuxuu">GitHub</a> · <a href="https://hansi77dhanu@gmail.com">Website</a></p>
 
