@@ -1,27 +1,66 @@
-# Hi 👋, I'm Hansani Dhanushika
-
-### Security Analyst
-
-<p align="left"> <img src="https://komarev.com/ghpvc/?username=Dhanuxuu&label=Profile%20views&color=0e75b6&style=flat" alt="Dhanuxuu" /> </p>
-
-- 🔭 I'm currently working on **creating honeypot for docker**
-- 🌱 I'm currently learning **Penetration Testing**
-- 👯 I'm looking to collaborate on **open source projects**
-- 📫 How to reach me **hansi77dhanu@gmail.com**
-- 👨‍💻 All of my projects are available at **[https://hansanidhanushika.vercel.app/](https://hansanidhanushika.vercel.app/)**
-- 📝 I regularly write articles on **[https://tech-rescue-hub.blogspot.com/](https://tech-rescue-hub.blogspot.com/)**
-<!-- - 📄 Know about my experiences **[https://www.overleaf.com/read/kfhzdnsmdrdj#ab054f](https://www.overleaf.com/read/kfhzdnsmdrdj#ab054f)**-->
-
----
-
-### Connect with me:
-<p align="left">
-<a href="https://github.com/Dhanuxuu" target="blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/github.svg" alt="Dhanuxuu" height="30" width="40" /></a>&ensp;<a href="https://linkedin.com/in/hansanidhanushika" target="blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="hansanidhanushika" height="30" width="40" /></a>&ensp;<a href="https://medium.com/@hansi77dhanu" target="blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/medium.svg" alt="@hansi77dhanu" height="30" width="40" /></a>&ensp;<a href="https://hackerrank.com/hansi77dhanu" target="blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/hackerrank.svg" alt="hansi77dhanu" height="30" width="40" /></a>&ensp;<a href="https://leetcode.com/HansaniDhanushika" target="blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="HansaniDhanushika" height="30" width="40" /></a>&ensp;<a href="https://auth.geeksforgeeks.org/user/hansi77d5h1" target="blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/geeks-for-geeks.svg" alt="hansi77d5h1" height="30" width="40" /></a>&ensp;<a href="https://discord.gg/dhanu_79325" target="blank"><img src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/discord.svg" alt="dhanu_79325" height="30" width="40" /></a>
+<p align="center">
+  <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=dhanuxuu"><img src="https://www.gitskins.com/api/section/hero?username=dhanuxuu&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F154684333%3Fu%3D43ffa86ca34be63c59fa1a6aaf762bf69bd54af0%26v%3D4" alt="dhanuxuu hero visual" /></a>
 </p>
 
-### Languages and Tools:
-<p align="left">
-  <a href="https://skillicons.dev">
-    <img src="https://skillicons.dev/icons?i=angular,aws,bash,bootstrap,c,css,django,docker,fastapi,figma,flask,git,java,js,kubernetes,laravel,linux,mongodb,mysql,nestjs,nodejs,opencv,php,postman,py,pytorch,react,scikitlearn,sqlite,tailwind,tensorflow,ts,vue" />
-  </a>
+<p align="center"><b>D. Hansani Dhanushika Katugampala </b> · Frontend or full-stack engineer<br/><sub>I'm an undergraduate at the University of Sri Jayewardenepura, currently pursuing a Bachelor of Computing (Honours) in Computer Science.</sub></p>
+
+<p align="center"><a href="https://github.com/dhanuxuu">GitHub</a> · <a href="https://hansi77dhanu@gmail.com">Website</a></p>
+
+<details open>
+<summary><b>📌 Top projects</b></summary>
+<br/>
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/projects?username=dhanuxuu&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F154684333%3Fu%3D43ffa86ca34be63c59fa1a6aaf762bf69bd54af0%26v%3D4" alt="dhanuxuu projects visual" />
 </p>
+
+- [Windows_API_with_Python](https://github.com/Dhanuxuu/Windows_API_with_Python) · ★ 0 — This repository focuses on moving beyond high-level frameworks by using Python to interact directly 
+- [Time_table](https://github.com/Dhanuxuu/Time_table) · ★ 0
+- [SpiritX_DevDreamers](https://github.com/Dhanuxuu/SpiritX_DevDreamers) · ★ 0
+- [skills-introduction-to-github](https://github.com/Dhanuxuu/skills-introduction-to-github) · ★ 0 — My clone repository
+- [skills-introduction-to-codeql](https://github.com/Dhanuxuu/skills-introduction-to-codeql) · ★ 0 — GitHub Skills: Introduction to CodeQL
+- [Simple_Honeypot](https://github.com/Dhanuxuu/Simple_Honeypot) · ★ 0
+
+</details>
+
+<details>
+<summary><b>🧰 Stack</b></summary>
+<br/>
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=dhanuxuu&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F154684333%3Fu%3D43ffa86ca34be63c59fa1a6aaf762bf69bd54af0%26v%3D4" alt="dhanuxuu stack visual" />
+</p>
+
+</details>
+
+<details>
+<summary><b>📊 By the numbers</b></summary>
+<br/>
+
+<b>24</b> public repositories, <b>0</b> stars, <b>0</b> contributions in the last year and <b>0</b> followers.
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=dhanuxuu&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F154684333%3Fu%3D43ffa86ca34be63c59fa1a6aaf762bf69bd54af0%26v%3D4" alt="dhanuxuu stats visual" />
+</p>
+
+</details>
+
+<details>
+<summary><b>🟩 Activity</b></summary>
+<br/>
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/heatmap?username=dhanuxuu&theme=neon" alt="dhanuxuu contribution activity" />
+</p>
+
+</details>
+
+<details>
+<summary><b>👋 Say hello</b></summary>
+<br/>
+
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/social?username=dhanuxuu&theme=neon&avatar=https%3A%2F%2Favatars.githubusercontent.com%2Fu%2F154684333%3Fu%3D43ffa86ca34be63c59fa1a6aaf762bf69bd54af0%26v%3D4" alt="dhanuxuu social visual" />
+</p>
+
+</details>
